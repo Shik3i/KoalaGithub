@@ -53,17 +53,19 @@
 
 		<h2>How to contribute a new visualizer</h2>
 		<p>
-			Visualizer metadata is maintained in the central JSON registry <code
-				>src/lib/data/visualizers.json</code
-			>.
+			Visualizer metadata is maintained in the central JSON registry <code>
+				src/lib/data/visualizers.json
+			</code>.
 		</p>
 		<ol class="steps-list">
 			<li>
 				Fork the repository on GitHub: <a
 					href="https://github.com/Shik3i/KoalaGithub"
 					target="_blank"
-					rel="noopener noreferrer">github.com/Shik3i/KoalaGithub</a
+					rel="noopener noreferrer"
 				>
+					github.com/Shik3i/KoalaGithub
+				</a>
 			</li>
 			<li>Add your visualizer definition to <code>src/lib/data/visualizers.json</code>.</li>
 			<li>Run <code>npm run test</code> to run data integrity checks.</li>
@@ -88,8 +90,10 @@
 				notices, please visit <a
 					href="https://koalastuff.net/legal"
 					target="_blank"
-					rel="noopener noreferrer">koalastuff.net/legal ↗</a
-				>.
+					rel="noopener noreferrer"
+				>
+					koalastuff.net/legal ↗
+				</a>.
 			</p>
 		</div>
 	</div>

@@ -1,5 +1,5 @@
 {
-	"extends": "./.svelte-kit/tsconfig.json",
+	"extends": "$app/tsconfig",
 	"compilerOptions": {
 		"allowJs": true,
 		"checkJs": true,
@@ -10,6 +10,8 @@
 		"sourceMap": true,
 		"strict": true,
 		"moduleResolution": "bundler",
-		"types": ["vitest"]
-	}
+		"types": ["vitest", "$app/types"]
+	},
+	"include": ["src", "tests", "*"],
+	"exclude": [".svelte-kit/**", "www/**", "node_modules/**"]
 }

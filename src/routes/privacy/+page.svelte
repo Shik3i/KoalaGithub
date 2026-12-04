@@ -63,9 +63,9 @@
 			<h2>1. Controller and contact</h2>
 			<p>
 				The operator identified in the
-				<a href="https://koalastuff.net/legal" target="_blank" rel="noopener noreferrer"
-					>KoalaStuff legal notice ↗</a
-				>
+				<a href="https://koalastuff.net/legal" target="_blank" rel="noopener noreferrer">
+					KoalaStuff legal notice ↗
+				</a>
 				is responsible for this service. Use the contact details published there for privacy questions
 				or requests.
 			</p>
