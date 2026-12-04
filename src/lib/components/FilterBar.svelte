@@ -95,8 +95,9 @@
 					class="clear-search"
 					onclick={() => (searchQuery = '')}
 					aria-label="Clear visualizer search"
-					><X size={16} weight="regular" aria-hidden="true" /></button
 				>
+					<X size={16} weight="regular" aria-hidden="true" />
+				</button>
 			{/if}
 		</div>
 
@@ -157,9 +158,9 @@
 				</button>
 			{/each}
 			{#if selectedTag}
-				<button type="button" class="clear-tag" onclick={() => (selectedTag = null)}
-					>Clear tag filter</button
-				>
+				<button type="button" class="clear-tag" onclick={() => (selectedTag = null)}>
+					Clear tag filter
+				</button>
 			{/if}
 		</div>
 	{/if}

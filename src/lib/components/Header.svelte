@@ -76,26 +76,34 @@
 				href="/"
 				class="nav-link"
 				class:active={isActive('/')}
-				aria-current={isActive('/') ? 'page' : undefined}>Hub</a
+				aria-current={isActive('/') ? 'page' : undefined}
 			>
+				Hub
+			</a>
 			<a
 				href="/guide"
 				class="nav-link"
 				class:active={isActive('/guide')}
-				aria-current={isActive('/guide') ? 'page' : undefined}>Guide</a
+				aria-current={isActive('/guide') ? 'page' : undefined}
 			>
+				Guide
+			</a>
 			<a
 				href="/about"
 				class="nav-link"
 				class:active={isActive('/about')}
-				aria-current={isActive('/about') ? 'page' : undefined}>About</a
+				aria-current={isActive('/about') ? 'page' : undefined}
 			>
+				About
+			</a>
 			<a
 				href="/privacy"
 				class="nav-link"
 				class:active={isActive('/privacy')}
-				aria-current={isActive('/privacy') ? 'page' : undefined}>Privacy</a
+				aria-current={isActive('/privacy') ? 'page' : undefined}
 			>
+				Privacy
+			</a>
 		</nav>
 
 		<div class="actions">

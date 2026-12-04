@@ -190,10 +190,10 @@
 				<GithubLogo size={15} weight="fill" aria-hidden="true" />
 				<span>Repo</span>
 				{#if visualizer.githubStars && visualizer.githubStars > 0}
-					<span class="star-count"
-						><Star size={12} weight="fill" aria-hidden="true" />
-						{formatStars(visualizer.githubStars)}</span
-					>
+					<span class="star-count">
+						<Star size={12} weight="fill" aria-hidden="true" />
+						{formatStars(visualizer.githubStars)}
+					</span>
 				{/if}
 			</a>
 		</div>
@@ -267,9 +267,9 @@
 
 			{#if imageState === 'error'}
 				<div class="error-box" style="min-height: {visualizer.estimatedHeight || 170}px;">
-					<span class="error-icon"
-						><WarningCircle size={28} weight="duotone" aria-hidden="true" /></span
-					>
+					<span class="error-icon">
+						<WarningCircle size={28} weight="duotone" aria-hidden="true" />
+					</span>
 					{#if visualizer.requiresExternalSetup}
 						<p class="error-text">
 							{#if isReferenceProfile}
@@ -289,22 +289,23 @@
 								target="_blank"
 								rel="noopener noreferrer"
 								class="retry-btn"
-								>{isReferenceProfile ? 'View Build Status' : 'View Setup Guide'}
-								<ArrowUpRight size={14} weight="bold" aria-hidden="true" /></a
 							>
-							<button type="button" class="open-direct-btn" onclick={handleRetry}
-								><ArrowClockwise size={14} weight="bold" aria-hidden="true" /> Retry</button
-							>
+								{isReferenceProfile ? 'View Build Status' : 'View Setup Guide'}
+								<ArrowUpRight size={14} weight="bold" aria-hidden="true" />
+							</a>
+							<button type="button" class="open-direct-btn" onclick={handleRetry}>
+								<ArrowClockwise size={14} weight="bold" aria-hidden="true" /> Retry
+							</button>
 						</div>
 					{:else}
 						<p class="error-text">Failed to load preview image from third-party provider.</p>
 						<div class="error-actions">
-							<button type="button" class="retry-btn" onclick={handleRetry}
-								><ArrowClockwise size={14} weight="bold" aria-hidden="true" /> Retry</button
-							>
-							<a href={imageUrl} target="_blank" rel="noopener noreferrer" class="open-direct-btn"
-								>Open Image Direct <ArrowUpRight size={14} weight="bold" aria-hidden="true" /></a
-							>
+							<button type="button" class="retry-btn" onclick={handleRetry}>
+								<ArrowClockwise size={14} weight="bold" aria-hidden="true" /> Retry
+							</button>
+							<a href={imageUrl} target="_blank" rel="noopener noreferrer" class="open-direct-btn">
+								Open Image Direct <ArrowUpRight size={14} weight="bold" aria-hidden="true" />
+							</a>
 						</div>
 					{/if}
 				</div>
@@ -349,9 +350,9 @@
 				</div>
 			</div>
 			<details class="workflow-details">
-				<summary class="workflow-summary"
-					>View GitHub Action workflow (.github/workflows/*.yml)</summary
-				>
+				<summary class="workflow-summary">
+					View GitHub Action workflow (.github/workflows/*.yml)
+				</summary>
 				<pre class="code-block yaml-block"><code>{visualizer.actionWorkflowYaml}</code></pre>
 			</details>
 		{:else}

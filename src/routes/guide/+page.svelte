@@ -69,17 +69,17 @@ jobs:
 				<span class="box-icon"><Lightbulb size={22} weight="duotone" aria-hidden="true" /></span>
 				<div>
 					<strong>Example:</strong> For username <code>Shik3i</code>, the repository is located at
-					<a href="https://github.com/Shik3i/Shik3i" target="_blank" rel="noopener noreferrer"
-						>github.com/Shik3i/Shik3i ↗</a
-					>.
+					<a href="https://github.com/Shik3i/Shik3i" target="_blank" rel="noopener noreferrer">
+						github.com/Shik3i/Shik3i ↗
+					</a>.
 				</div>
 			</div>
 
 			<ol class="step-list">
 				<li>
-					Go to <a href="https://github.com/new" target="_blank" rel="noopener noreferrer"
-						>github.com/new ↗</a
-					>.
+					Go to <a href="https://github.com/new" target="_blank" rel="noopener noreferrer">
+						github.com/new ↗
+					</a>.
 				</li>
 				<li>In the <strong>Repository name</strong> field, enter your exact GitHub username.</li>
 				<li>Ensure the repository is set to <strong>Public</strong>.</li>
