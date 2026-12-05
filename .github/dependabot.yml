@@ -8,6 +8,15 @@ updates:
       frontend:
         patterns:
           - '*'
+    ignore:
+      # TypeScript 7 (native port) ist im Frontend-Toolchain noch nicht nutzbar:
+      # svelte-check@4.7 deklariert peer typescript ^5 || ^6 und crasht mit 7.0
+      # ("Cannot read properties of undefined (reading 'newLine')"), @sveltejs/kit@3
+      # verlangt für TS 7 ausserdem >=7.1. npm ci bricht daher mit ERESOLVE ab.
+      # Ignore entfernen, sobald svelte-check eine 7.x-Peerspanne deklariert.
+      - dependency-name: typescript
+        update-types:
+          - version-update:semver-major
 
   - package-ecosystem: gomod
     directory: /
